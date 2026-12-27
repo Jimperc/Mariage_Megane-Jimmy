@@ -167,7 +167,7 @@ button {
 @keyframes ouvrirGauche {
 
     to {
-        transform:translateX(-35%);
+        transform:translateX(-110%);
     }
 
 }
@@ -176,7 +176,7 @@ button {
 @keyframes ouvrirDroite {
 
     to {
-        transform:translateX(35%);
+        transform:translateX(-110%);
     }
 
 }
