@@ -164,20 +164,30 @@ button {
 }
 
 
-@keyframes ouvrirGauche {
+@keyframes ouvreGauche {
 
-    to {
+    0% {
+        transform:translateX(0);
+    }
+
+    100% {
         transform:translateX(-110%);
     }
 
 }
 
 
-@keyframes ouvrirDroite {
+@keyframes ouvreDroite {
 
-    to {
-        transform:translateX(-110%);
+    0% {
+        transform:translateX(0);
     }
+
+    100% {
+        transform:translateX(110%);
+    }
+
+}
 
 }
 
