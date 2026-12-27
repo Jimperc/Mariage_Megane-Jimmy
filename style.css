@@ -74,7 +74,7 @@ h1 {
 
     height:120%;
 
-    width:45%;
+    width:50%;
 
     background:rgba(45,70,25,.75);
 
@@ -84,26 +84,24 @@ h1 {
 
 .gauche {
 
-    left:0;
+    left:-5%;
 
-    border-radius:0 80% 80% 0;
+    border-radius:0 100% 100% 0;
 
     animation:ouvreGauche 8s forwards;
 
 }
 
 
-
 .droite {
 
-    right:0;
+    right:-5%;
 
-    border-radius:80% 0 0 80%;
+    border-radius:100% 0 0 100%;
 
     animation:ouvreDroite 8s forwards;
 
 }
-
 
 #menu {
 
@@ -159,7 +157,7 @@ button {
     }
 
     to {
-        transform:translateX(-110%);
+        transform:translateX(-120%);
     }
 
 }
@@ -172,7 +170,7 @@ button {
     }
 
     to {
-        transform:translateX(110%);
+        transform:translateX(120%);
     }
 
 }
