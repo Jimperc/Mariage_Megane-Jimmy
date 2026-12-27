@@ -19,13 +19,23 @@ body {
     height:100vh;
     width:100%;
 
-    background-image: url("images/saule.jpg");
+    background:
+    linear-gradient(
+        rgba(0,0,0,.25),
+        rgba(0,0,0,.45)
+    ),
+    url("images/saule.jpg");
 
-    background-size: cover;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
 
-    background-position: center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
 
-    background-repeat: no-repeat;
+    overflow:hidden;
+    position:relative;
 
 }
 
