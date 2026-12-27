@@ -1,0 +1,202 @@
+* {
+    box-sizing:border-box;
+}
+
+
+body {
+    margin:0;
+    height:100vh;
+    overflow:hidden;
+    font-family:Georgia,serif;
+}
+
+
+.scene {
+
+    height:100vh;
+    width:100%;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.25),
+    rgba(0,0,0,0.45)
+    ),
+    url("saule.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+/* caméra qui avance */
+
+.content {
+
+    text-align:center;
+    animation:
+    avance 8s forwards;
+
+}
+
+
+h1 {
+
+    color:white;
+
+    font-size:
+    clamp(35px,6vw,70px);
+
+    text-shadow:
+    0 5px 15px black;
+
+    animation:
+    apparition 5s forwards;
+
+}
+
+
+/* branches du saule */
+
+.branches {
+
+    position:absolute;
+
+    top:-10%;
+    width:45%;
+    height:90%;
+
+    background:
+    linear-gradient(
+    90deg,
+    #273b1c,
+    #60783c
+    );
+
+    z-index:2;
+
+    transition:
+    transform 4s ease;
+
+}
+
+
+.left {
+
+    left:-5%;
+
+    border-radius:
+    0 80% 80% 0;
+
+    animation:
+    ouvrirGauche 8s forwards;
+
+}
+
+
+
+.right {
+
+    right:-5%;
+
+    border-radius:
+    80% 0 0 80%;
+
+    animation:
+    ouvrirDroite 8s forwards;
+
+}
+
+
+
+#menu {
+
+    opacity:0;
+
+    animation:
+    menu 2s 6s forwards;
+
+}
+
+
+
+button {
+
+    display:block;
+
+    margin:15px auto;
+
+    padding:
+    15px 35px;
+
+    border:0;
+
+    border-radius:40px;
+
+    background:#e5d2a3;
+
+    color:#334b27;
+
+    font-size:20px;
+
+}
+
+
+
+@keyframes avance {
+
+    from {
+        transform:scale(1);
+    }
+
+    to {
+        transform:scale(1.15);
+    }
+
+}
+
+
+@keyframes ouvrirGauche {
+
+    to {
+        transform:translateX(-35%);
+    }
+
+}
+
+
+@keyframes ouvrirDroite {
+
+    to {
+        transform:translateX(35%);
+    }
+
+}
+
+
+@keyframes apparition {
+
+    0%,70% {
+        opacity:1;
+    }
+
+    100% {
+        opacity:0;
+    }
+
+}
+
+
+@keyframes menu {
+
+    to {
+        opacity:1;
+    }
+
+}
