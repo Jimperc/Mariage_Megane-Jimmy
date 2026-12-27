@@ -1,14 +1,17 @@
 * {
-    box-sizing:border-box;
+    box-sizing: border-box;
 }
 
 
 body {
+
     margin:0;
     height:100vh;
     overflow:hidden;
     font-family:Georgia,serif;
+
 }
+
 
 
 .scene {
@@ -17,11 +20,14 @@ body {
     width:100%;
 
     background:
+
     linear-gradient(
         rgba(0,0,0,.25),
         rgba(0,0,0,.45)
     ),
+
     url("images/saule.jpg");
+
 
     background-size:cover;
     background-position:center;
@@ -37,44 +43,18 @@ body {
 }
 
 
-/* caméra qui avance */
 
-.content {
-
-    text-align:center;
-    animation:
-    avance 8s forwards;
-
-}
-
-
-h1 {
-
-    color:white;
-
-    font-size:
-    clamp(35px,6vw,70px);
-
-    text-shadow:
-    0 5px 15px black;
-
-    animation:
-    apparition 5s forwards;
-
-}
-
-
-/* branches du saule */
+/* VOLETS DU SAULE */
 
 .branches {
 
     position:absolute;
 
-    top:-10%;
-
-    height:120%;
+    top:0;
 
     width:50%;
+
+    height:100%;
 
     background:rgba(45,70,25,.75);
 
@@ -82,33 +62,66 @@ h1 {
 
 }
 
+
+
 .gauche {
 
-    left:-5%;
+    left:0;
 
-    border-radius:0 100% 100% 0;
-
-    animation:ouvreGauche 8s forwards;
+    animation:
+    ouvreGauche 8s forwards;
 
 }
+
 
 
 .droite {
 
-    right:-5%;
+    right:0;
 
-    border-radius:100% 0 0 100%;
-
-    animation:ouvreDroite 8s forwards;
+    animation:
+    ouvreDroite 8s forwards;
 
 }
+
+
+
+/* TEXTE */
+
+.camera {
+
+    position:relative;
+
+    z-index:1;
+
+    text-align:center;
+
+}
+
+
+
+h1 {
+
+    color:white;
+
+    font-size:clamp(35px,6vw,70px);
+
+    text-shadow:
+    0 5px 15px black;
+
+    animation:
+    apparition 8s forwards;
+
+}
+
+
 
 #menu {
 
     opacity:0;
 
     animation:
-    menu 2s 6s forwards;
+    apparitionMenu 2s 8s forwards;
 
 }
 
@@ -120,16 +133,15 @@ button {
 
     margin:15px auto;
 
-    padding:
-    15px 35px;
+    padding:15px 40px;
 
-    border:0;
+    border:none;
 
     border-radius:40px;
 
-    background:#e5d2a3;
+    background:#dfc995;
 
-    color:#334b27;
+    color:#384c27;
 
     font-size:20px;
 
@@ -137,64 +149,89 @@ button {
 
 
 
-@keyframes avance {
-
-    from {
-        transform:scale(1);
-    }
-
-    to {
-        transform:scale(1.15);
-    }
-
-}
-
+/* ANIMATIONS */
 
 @keyframes ouvreGauche {
 
-    from {
+
+    0% {
+
         transform:translateX(0);
+
     }
 
-    to {
-        transform:translateX(-120%);
+
+    100% {
+
+        transform:translateX(-110%);
+
     }
 
 }
+
 
 
 @keyframes ouvreDroite {
 
-    from {
+
+    0% {
+
         transform:translateX(0);
+
     }
 
-    to {
-        transform:translateX(120%);
+
+    100% {
+
+        transform:translateX(110%);
+
     }
 
 }
+
+
 
 @keyframes apparition {
 
-    0%,70% {
-        opacity:1;
+
+    0% {
+
+        opacity:0;
+
     }
+
+
+    50% {
+
+        opacity:0;
+
+    }
+
 
     100% {
-        opacity:0;
+
+        opacity:1;
+
     }
 
 }
 
 
-@keyframes menu {
+
+@keyframes apparitionMenu {
+
+
+    from {
+
+        opacity:0;
+
+    }
+
 
     to {
+
         opacity:1;
+
     }
 
-}
-body {
-    border: 0 !important;
 }
