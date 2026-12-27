@@ -166,7 +166,7 @@ button {
 
 @keyframes ouvreGauche {
 
-    left:0% {
+    0% {
         transform:translateX(0);
     }
 
@@ -179,7 +179,7 @@ button {
 
 @keyframes ouvreDroite {
 
-    right:0% {
+    0% {
         transform:translateX(0);
     }
 
@@ -188,9 +188,6 @@ button {
     }
 
 }
-
-}
-
 
 @keyframes apparition {
 
