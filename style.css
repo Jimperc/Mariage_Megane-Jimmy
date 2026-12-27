@@ -16,21 +16,13 @@ body {
     height:100vh;
     width:100%;
 
-    background:
-    linear-gradient(
-    rgba(0,0,0,0.25),
-    rgba(0,0,0,0.45)
-    ),
-    url("./image/saule.jpg");
+    background-image: url("images/saule.jpg");
 
-    background-size:cover;
-    background-position:center;
+    background-size: cover;
 
-    position:relative;
+    background-position: center;
 
-    display:flex;
-    justify-content:center;
-    align-items:center;
+    background-repeat: no-repeat;
 
 }
 
