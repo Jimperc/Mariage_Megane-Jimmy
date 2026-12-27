@@ -71,50 +71,38 @@ h1 {
     position:absolute;
 
     top:-10%;
+
+    height:120%;
+
     width:45%;
-    height:90%;
 
-    background:
-    linear-gradient(
-    90deg,
-    #273b1c,
-    #60783c
-    );
+    background:rgba(45,70,25,.75);
 
-    z-index:2;
-
-    transition:
-    transform 4s ease;
+    z-index:3;
 
 }
 
-
-.left {
+.gauche {
 
     left:0;
 
-    border-radius:
-    0 80% 80% 0;
+    border-radius:0 80% 80% 0;
 
-    animation:
-    ouvrirGauche 8s forwards;
+    animation:ouvreGauche 8s forwards;
 
 }
 
 
 
-.right {
+.droite {
 
     right:0;
 
-    border-radius:
-    80% 0 0 80%;
+    border-radius:80% 0 0 80%;
 
-    animation:
-    ouvrirDroite 8s forwards;
+    animation:ouvreDroite 8s forwards;
 
 }
-
 
 
 #menu {
